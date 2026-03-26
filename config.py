@@ -1,0 +1,5 @@
+api_type = "openai"
+api_key = "your_api_key_here"
+api_base = "https://dashscope.aliyuncs.com/compatible-mode/v1"
+api_version = ""
+model_name = "qwen-plus"

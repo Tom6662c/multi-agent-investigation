@@ -69,7 +69,32 @@ python main_autonomous_device.py
 - [autonomous_device_recommendation_link_check.md](autonomous_device_recommendation_link_check.md)：链接有效性检查结果
 - [research_memory.md](research_memory.md)：每次调研的步骤/心得/踩坑沉淀
 
-## 5. 调研方法简介
+## 5. 如何修改调研主题
+
+在 [main_autonomous_device.py](main_autonomous_device.py) 的 `main()` 中修改 `topic` 变量即可：
+
+```python
+topic = "你的新调研主题"
+```
+
+建议主题写法（更容易检索到有效来源）：
+- 说明应用场景：如 Robotaxi / 物流园区 / 矿区
+- 说明设备范围：如 AGX Orin / Thor / x86+RTX
+- 说明约束条件：如 2025-2026、预算区间、传感器类型
+
+示例：
+
+```python
+topic = "Robotaxi 场景车端计算平台选型：对比 AGX Orin、Jetson Thor 与 x86+RTX，覆盖 LiDAR+Camera+Radar 融合与端到端规控部署（2025-2026）"
+```
+
+修改后重新运行：
+
+```powershell
+python main_autonomous_device.py
+```
+
+## 6. 调研方法简介
 
 本项目采用“检索 -> 结构化 -> 规划 -> 复盘”的多 Agent 方法：
 

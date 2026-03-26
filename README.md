@@ -2,6 +2,8 @@
 
 这是一个基于 LangChain 的多 Agent 调研脚本，面向 AutowareUniverse 车端部署设备选型。
 
+主要参考文档：[【Multi-agent】智能科研助手实战项目-腾讯云开发者社区-腾讯云](https://cloud.tencent.com/developer/article/2592591)
+
 核心目标：
 
 - 检索设备与部署资料（论文 + 厂商官方来源）
